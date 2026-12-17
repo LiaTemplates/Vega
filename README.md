@@ -3,7 +3,7 @@ author:   André Dietrich
 
 email:    LiaScript@web.de
 
-version:  0.1.0
+version:  0.1.1
 
 language: en
 
@@ -196,7 +196,7 @@ ready() ? exec() : (later(200), 'LIA: wait')
   } else if (tries > 0) {
     setTimeout(draw, 50, tries - 1)  // the template is still loading
   } else {
-    send.lia('Vega: the template could not be loaded', [], false)
+    send.lia('Vega: the template could not be loaded', false)
   }
 })(200)
 'LIA: wait'
@@ -232,7 +232,7 @@ change it as you like.
                            {{1}}
 1. Load the macros via `import:` in your course header, either a fixed release:
 
-   `import: https://raw.githubusercontent.com/LiaTemplates/Vega/0.1.0/README.md`
+   `import: https://raw.githubusercontent.com/LiaTemplates/Vega/0.1.1/README.md`
 
    or always the latest version:
 
@@ -464,7 +464,7 @@ ready() ? exec() : (later(200), 'LIA: wait')
   } else if (tries > 0) {
     setTimeout(draw, 50, tries - 1)  // the template is still loading
   } else {
-    send.lia('Vega: the template could not be loaded', [], false)
+    send.lia('Vega: the template could not be loaded', false)
   }
 })(200)
 'LIA: wait'
